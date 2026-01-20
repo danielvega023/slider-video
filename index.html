@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>América Latina - Video Slider</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <section>
+        <div class="bannerVideo" id="slideShow">
+            <video src="img/video1.mp4" autoplay muted loop class="active"></video>
+            <video src="img/video2.mp4" autoplay muted loop></video>
+            <video src="img/video3.mp4" autoplay muted loop></video>
+            <video src="img/video4.mp4" autoplay muted loop></video>
+            <video src="img/video5.mp4" autoplay muted loop></video>
+        </div>
+        <div class="container">
+            <header id="navbar">
+                <a href="#" class="logo">América Latina</a>
+                <ul>
+                    <li><a href="#" class="active">Inicio</a></li>
+                    <li><a href="#">Destinos</a></li>
+                    <li><a href="#">Cultura</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+                <span class="menuIcon" onclick="toggleMenu()"></span>
+            </header>
+            <div class="content">
+                <div class="bannerText" id="slideShowText">
+                    <div class="active">
+                        <h2>Argentina</h2>
+                        <p>
+                            Tierra del tango, el asado y los majestuosos glaciares. Desde las vibrantes calles de Buenos Aires hasta los imponentes picos de la Patagonia, Argentina te espera con su pasión, su fútbol y su incomparable gastronomía. Descubrí la tierra de Maradona y Messi.
+                        </p>
+                    </div>
+                    <div>
+                        <h2>Brazil</h2>
+                        <p>
+                            El gigante de Sudamérica, hogar del Carnaval, el samba y las playas más famosas del mundo. Desde el Cristo Redentor en Río de Janeiro hasta la selva amazónica, Brasil es pura energía, color y alegría. Vení a sentir el ritmo del fútbol y la bossa nova.
+                        </p>
+                    </div>
+                    <div>
+                        <h2>México</h2>
+                        <p>
+                            Cuna de antiguas civilizaciones y sabores inolvidables. Entre las pirámides mayas, las playas caribeñas y la vibrante Ciudad de México, encontrarás una mezcla única de tradición y modernidad. Disfrutá del tequila, el mariachi y la calidez de su gente.
+                        </p>
+                    </div>
+                    <div>
+                        <h2>Uruguay</h2>
+                        <p>
+                            La Suiza de América, con sus tranquilas playas, su rica historia y su delicioso asado. Desde la elegante Montevideo hasta la bohemia Punta del Este, Uruguay te ofrece relax, buen vino y la calidez de su gente. Conocé la tierra del candombe y el mate.
+                        </p>
+                    </div>
+                    <div>
+                        <h2>América Latina</h2>
+                        <p>
+                            Un continente lleno de diversidad, desde las ruinas incas hasta las selvas tropicales. Cada país tiene su propio ritmo, su propia historia y su propia magia. Descubrí la riqueza cultural, natural y gastronómica de esta tierra única.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <ul class="controls">
+                <li onclick="prevSlide();prevSlideText();"><img src="img/left.png" alt="Anterior"></li>
+                <li onclick="nextSlide();nextSlideText();"><img src="img/right.png" alt="Siguiente"></li>
+            </ul>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
